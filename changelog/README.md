@@ -21,6 +21,10 @@ under the License.
 
 <!-- Note: contrary to 3.x, insert new entries *first* in their section -->
 
+### 4.19.5 (in progress)
+
+- [improvement] CASSJAVA-150: Use the native LZ4 decoder for CQL frames when available
+
 ### 4.19.4
 
 - [improvement] CASSJAVA-137: Bump Netty to 4.1.138
